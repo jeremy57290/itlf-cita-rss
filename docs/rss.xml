@@ -4,10 +4,24 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Sat, 05 Dec 2026 17:48:17 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 23:29:19 +0000</lastBuildDate>
 <item>
-<title>🚦 POINT TRAFIC LUXEMBOURG – 05/12 à 18h48</title>
-<description>🚦 POINT TRAFIC LUXEMBOURG – 05/12 à 18h48
+<title>🚨 LUXEMBOURG – A7 | Accident</title>
+<description>🚨 LUXEMBOURG – A7 | Accident
+📍 Tunnel Gosseldange en direction de Grunewald
+⚠️ 1 voie(s) restreinte(s).
+🛣️ Voie concernée : bande d’arrêt d’urgence, voie de gauche.
+📏 Secteur concerné : environ 80 m.
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-995277fb90d266d50adb9e67-n-bbccdd96d739fec0a93304a4</guid>
+<pubDate>Sat, 05 Dec 2026 23:29:19 +0000</pubDate>
+</item>
+<item>
+<title>🚦 POINT TRAFIC LUXEMBOURG – 06/12 à 00h29</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 06/12 à 00h29
 
 🚗 Voici les principales perturbations de circulation :
 
@@ -19,6 +33,12 @@
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+
+🛣️ A7
+• Accident – Tunnel Gosseldange en direction de Grunewald (1 voie(s) restreinte(s))
+• Travaux de maintenance – Grunewald/Kirchberg: sortie depuis Friedhof
+• Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
+• Défaillance d’équipement routier – Tunnel Grouft en direction de Grunewald
 
 🛣️ A3
 • Travaux de maintenance – Autoroute de Thionville, vers Luxembourg (2 voie(s) restreinte(s))
@@ -35,16 +55,11 @@
 • Travaux de maintenance – Autoroute de Tréves, vers Trier
 • Travaux de maintenance – Autoroute de Tréves, vers Trier
 
-🛣️ A7
-• Travaux de maintenance – Grunewald/Kirchberg: sortie depuis Friedhof
-• Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
-• Défaillance d’équipement routier – Tunnel Grouft en direction de Grunewald
-
 ⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
 🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-summary-2e337fcc1e38d762868c19c0</guid>
-<pubDate>Sat, 05 Dec 2026 17:48:17 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-7e74ceef866c8ffffd377478</guid>
+<pubDate>Sat, 05 Dec 2026 23:29:19 +0000</pubDate>
 </item>
 </channel></rss>
