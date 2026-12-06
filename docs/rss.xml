@@ -4,12 +4,53 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Sun, 06 Dec 2026 13:25:53 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 21:24:58 +0000</lastBuildDate>
 <item>
-<title>🚦 POINT TRAFIC LUXEMBOURG – 06/12 à 14h25</title>
-<description>🚦 POINT TRAFIC LUXEMBOURG – 06/12 à 14h25
+<title>⚠️ LUXEMBOURG – A1 | Véhicule immobilisé</title>
+<description>⚠️ LUXEMBOURG – A1 | Véhicule immobilisé
+📍 Autoroute de Tréves, vers Trier
+🛣️ Voie concernée : bande d’arrêt d’urgence.
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-558a264c6ae3f7338307ff82-n-3ac207739e014341b44ac65a</guid>
+<pubDate>Sun, 06 Dec 2026 21:24:58 +0000</pubDate>
+</item>
+<item>
+<title>🚧 LUXEMBOURG – A6 | Travaux de maintenance</title>
+<description>🚧 LUXEMBOURG – A6 | Travaux de maintenance
+📍 Autoroute d'Arlon, vers Arlon
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-ad9b7a82695c2a1f954b6f74-n-0ff601207b6f1a5711caa65f</guid>
+<pubDate>Sun, 06 Dec 2026 21:24:58 +0000</pubDate>
+</item>
+<item>
+<title>🚧 LUXEMBOURG – A6 | Travaux de maintenance</title>
+<description>🚧 LUXEMBOURG – A6 | Travaux de maintenance
+📍 Autoroute d'Arlon, vers Gasperich
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-e3b2c06907e239b4de4edb5b-n-ce24c102726f7f8f6790d92c</guid>
+<pubDate>Sun, 06 Dec 2026 21:24:58 +0000</pubDate>
+</item>
+<item>
+<title>🚦 POINT TRAFIC LUXEMBOURG – 06/12 à 22h24</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 06/12 à 22h24
 
 🚗 Voici les principales perturbations de circulation :
+
+🛣️ A1
+• Véhicule immobilisé – Autoroute de Tréves, vers Trier
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
 
 🛣️ A13
 • Obstacle sur la chaussée – Tunnel Markusberg en direction de Allemagne (Sarre) (1 voie(s) restreinte(s))
@@ -28,23 +69,18 @@
 
 🛣️ A6
 • Travaux de maintenance – Autoroute d'Arlon, vers Gasperich (1 voie(s) restreinte(s))
-
-🛣️ A1
-• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
-• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
-• Travaux de maintenance – Autoroute de Tréves, vers Trier
-• Travaux de maintenance – Autoroute de Tréves, vers Trier
+• Travaux de maintenance – Autoroute d'Arlon, vers Arlon
+• Travaux de maintenance – Autoroute d'Arlon, vers Gasperich
 
 🛣️ A7
-• Travaux de maintenance – Grunewald/Kirchberg: sortie depuis Friedhof
 • Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
-• Défaillance d’équipement routier – Tunnel Grouft en direction de Grunewald
+… et 1 autres perturbations en cours.
 
 ⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
 🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-summary-606f15debe812aa892935b9d</guid>
-<pubDate>Sun, 06 Dec 2026 13:25:53 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-66c496ac7ff9a6807781f8f7</guid>
+<pubDate>Sun, 06 Dec 2026 21:24:58 +0000</pubDate>
 </item>
 </channel></rss>
