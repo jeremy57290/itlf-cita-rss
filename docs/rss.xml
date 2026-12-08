@@ -4,49 +4,31 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Tue, 08 Dec 2026 01:54:35 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:35:21 +0000</lastBuildDate>
 <item>
-<title>🚦 POINT TRAFIC LUXEMBOURG – 08/12 à 02h54</title>
-<description>🚦 POINT TRAFIC LUXEMBOURG – 08/12 à 02h54
+<title>⚠️ LUXEMBOURG – A7 | Véhicule immobilisé</title>
+<description>⚠️ LUXEMBOURG – A7 | Véhicule immobilisé
+📍 Autoroute du Nord, vers Grunewald
+📏 Secteur concerné : environ 100 m.
 
-🚗 Voici les principales perturbations de circulation :
-
-🛣️ A13
-• Obstacle sur la chaussée – Tunnel Markusberg en direction de Allemagne (Sarre) (1 voie(s) restreinte(s))
-• Travaux – Collectrice du Sud, vers Petange (1 voie(s) restreinte(s))
-• Travaux – Collectrice du Sud, vers Schengen (1 voie(s) restreinte(s))
-• Défaillance d’équipement routier – Tunnel Markusberg en direction de Allemagne (Sarre)
-• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
-• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
-• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
-
-🛣️ A6
-• Véhicule immobilisé – Gasperich: Cessange vers Bettembourg
-• Travaux de maintenance – Autoroute d'Arlon, vers Gasperich (1 voie(s) restreinte(s))
-• Travaux de maintenance – Autoroute d'Arlon, vers Arlon
-• Travaux de maintenance – Autoroute d'Arlon, vers Gasperich
-
-🛣️ A3
-• Travaux de maintenance – Autoroute de Thionville, vers Luxembourg (2 voie(s) restreinte(s))
-• Travaux de maintenance – Autoroute de Thionville, vers Metz (2 voie(s) restreinte(s))
-• Travaux de maintenance – Autoroute de Thionville, vers Luxembourg
-• Travaux – Gasperich: Bettembourg vers Grunewald
-
-🛣️ A1
-• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
-• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
-• Travaux de maintenance – Autoroute de Tréves, vers Trier
-• Travaux de maintenance – Autoroute de Tréves, vers Trier
-
-🛣️ A7
-• Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
-… et 1 autres perturbations en cours.
-
-⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
-🚗 Adaptez votre itinéraire et restez prudents.
+⚠️ Restez prudents et adaptez votre itinéraire.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-summary-b92ab35968cdd0a6d84bf961</guid>
-<pubDate>Tue, 08 Dec 2026 01:54:35 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-80200a515b611e03d8336c87-n-3548500739cfe26a9cb31967</guid>
+<pubDate>Tue, 08 Dec 2026 12:35:21 +0000</pubDate>
+</item>
+<item>
+<title>🚨 LUXEMBOURG – A13 | Accident</title>
+<description>🚨 LUXEMBOURG – A13 | Accident
+📍 Collectrice du Sud, vers Schengen
+⚠️ 1 voie(s) restreinte(s).
+🛣️ Voie concernée : voie de gauche.
+📏 Secteur concerné : environ 100 m.
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-f3def56a32027a0520f0d0aa-n-4351186084bbecad96b85691</guid>
+<pubDate>Tue, 08 Dec 2026 12:35:21 +0000</pubDate>
 </item>
 </channel></rss>
