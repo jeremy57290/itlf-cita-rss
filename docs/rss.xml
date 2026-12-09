@@ -4,23 +4,25 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Tue, 08 Dec 2026 23:44:58 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 07:58:56 +0000</lastBuildDate>
 <item>
-<title>⚠️ LUXEMBOURG – A4 | Véhicule immobilisé</title>
-<description>⚠️ LUXEMBOURG – A4 | Véhicule immobilisé
-📍 Esch: Lankelz vers Bettembourg
-🛣️ Voie concernée : bande d’arrêt d’urgence.
-📏 Secteur concerné : environ 100 m.
+<title>🚧 LUXEMBOURG – A7 | Travaux de maintenance</title>
+<description>🚧 LUXEMBOURG – A7 | Travaux de maintenance
+📍 Autoroute du Nord, vers Grunewald
+⚠️ 1 voie(s) restreinte(s).
+🛣️ Voie concernée : bande d’arrêt d’urgence, voie de gauche.
+📏 Secteur concerné : environ 1,5 km.
+ℹ️ Entretient: Ligne haute tension
 
 ⚠️ Restez prudents et adaptez votre itinéraire.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-78e2031466bd5d149719d763-n-e7c69bd855b9f103f6b85184</guid>
-<pubDate>Tue, 08 Dec 2026 23:44:58 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-f60d57fe2079709c825dcfe1-n-a90d24e68718d8400960973b</guid>
+<pubDate>Wed, 09 Dec 2026 07:58:56 +0000</pubDate>
 </item>
 <item>
-<title>🚦 POINT TRAFIC LUXEMBOURG – 09/12 à 00h44</title>
-<description>🚦 POINT TRAFIC LUXEMBOURG – 09/12 à 00h44
+<title>🚦 POINT TRAFIC LUXEMBOURG – 09/12 à 08h58</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 09/12 à 08h58
 
 🚗 Voici les principales perturbations de circulation :
 
@@ -33,9 +35,12 @@
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
 
-🛣️ A4
-• Obstacle sur la chaussée – Autoroute d'Esch, vers Hollerich (2 voie(s) restreinte(s))
-• Véhicule immobilisé – Esch: Lankelz vers Bettembourg
+🛣️ A1
+• Travaux de maintenance – Autoroute de Tréves, vers Trier (1 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
 
 🛣️ A3
 • Travaux de maintenance – Autoroute de Thionville, vers Luxembourg (2 voie(s) restreinte(s))
@@ -45,21 +50,18 @@
 
 🛣️ A6
 • Travaux de maintenance – Autoroute d'Arlon, vers Gasperich (1 voie(s) restreinte(s))
-• Travaux de maintenance – Autoroute d'Arlon, vers Arlon
-• Travaux de maintenance – Autoroute d'Arlon, vers Gasperich
 
-🛣️ A1
-• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
-• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
-• Travaux de maintenance – Autoroute de Tréves, vers Trier
-• Travaux de maintenance – Autoroute de Tréves, vers Trier
-… et 4 autres perturbations en cours.
+🛣️ A7
+• Travaux de maintenance – Autoroute du Nord, vers Grunewald (1 voie(s) restreinte(s))
+• Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
+• Défaillance d’équipement routier – Tunnel Grouft en direction de Grunewald
+… et 2 autres perturbations en cours.
 
 ⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
 🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-summary-871604452584131cbe7d4643</guid>
-<pubDate>Tue, 08 Dec 2026 23:44:58 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-6c7839334b6da6b19693ec85</guid>
+<pubDate>Wed, 09 Dec 2026 07:58:56 +0000</pubDate>
 </item>
 </channel></rss>
