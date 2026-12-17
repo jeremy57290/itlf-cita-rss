@@ -4,68 +4,87 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Thu, 17 Dec 2026 14:15:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:02:31 +0000</lastBuildDate>
 <item>
-<title>⚠️ LUXEMBOURG – A6 | Véhicule immobilisé</title>
-<description>⚠️ LUXEMBOURG – A6 | Véhicule immobilisé
-📍 Autoroute d'Arlon, vers Gasperich
+<title>⚠️ LUXEMBOURG – A1 | Véhicule immobilisé</title>
+<description>⚠️ LUXEMBOURG – A1 | Véhicule immobilisé
+📍 Autoroute de Tréves, vers Gasperich
 🛣️ Voie concernée : bande d’arrêt d’urgence.
 
 ⚠️ Restez prudents et adaptez votre itinéraire.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-358c3a83e669535adf72e5e2-n-59b4dc01239f93cee444421e</guid>
-<pubDate>Thu, 17 Dec 2026 14:15:03 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-2e731baa00cccce163b77644-n-56c364d5adebcf212f1cb808</guid>
+<pubDate>Thu, 17 Dec 2026 19:02:31 +0000</pubDate>
 </item>
 <item>
-<title>🚨 LUXEMBOURG – A1 | Accident</title>
-<description>🚨 LUXEMBOURG – A1 | Accident
-📍 Autoroute de Tréves, vers Gasperich
-🛣️ Voie concernée : bande d’arrêt d’urgence.
-📏 Secteur concerné : environ 100 m.
+<title>🚨 LUXEMBOURG – A3 | Accident</title>
+<description>🚨 LUXEMBOURG – A3 | Accident
+📍 Autoroute de Thionville, vers Metz
+⚠️ 2 voie(s) restreinte(s).
+🛣️ Voie concernée : voie centrale, voie de droite.
 
 ⚠️ Restez prudents et adaptez votre itinéraire.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-62ffeea07fde224292eaa653-n-9741dfce4f85fb56a2ad5391</guid>
-<pubDate>Thu, 17 Dec 2026 14:15:03 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-ef12cd236901df41d76295fc-n-aa79481020bc072f69bb6dc6</guid>
+<pubDate>Thu, 17 Dec 2026 19:02:31 +0000</pubDate>
 </item>
 <item>
-<title>⚠️ LUXEMBOURG – A1 | Obstacle sur la chaussée</title>
-<description>⚠️ LUXEMBOURG – A1 | Obstacle sur la chaussée
-📍 Autoroute de Tréves, vers Gasperich
+<title>🚧 LUXEMBOURG – A7 | Travaux de maintenance</title>
+<description>🚧 LUXEMBOURG – A7 | Travaux de maintenance
+📍 Autoroute du Nord, vers Nord
 ⚠️ 1 voie(s) restreinte(s).
-🛣️ Voie concernée : voie de gauche.
+🛣️ Voie concernée : bande d’arrêt d’urgence, voie de gauche.
+📏 Secteur concerné : environ 400 m.
+ℹ️ Chantier mobile mat der Biischt
 
 ⚠️ Restez prudents et adaptez votre itinéraire.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-e3010bf72af4fc10a8ceceed-n-cbe97413fe1e38d73ff1cad3</guid>
-<pubDate>Thu, 17 Dec 2026 14:15:03 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-430cfbc768c2badfb4d6c99f-n-7612fa1a6f0ead9a09098de7</guid>
+<pubDate>Thu, 17 Dec 2026 19:02:31 +0000</pubDate>
 </item>
 <item>
-<title>⚠️ LUXEMBOURG – A1 | Véhicule immobilisé</title>
-<description>⚠️ LUXEMBOURG – A1 | Véhicule immobilisé
-📍 Potaschberg: entrée vers Allemagne
-🛣️ Voie concernée : bande d’arrêt d’urgence.
-📏 Secteur concerné : environ 593 m.
+<title>🚦 POINT TRAFIC LUXEMBOURG – 17/12 à 20h02</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 17/12 à 20h02
 
-⚠️ Restez prudents et adaptez votre itinéraire.
+🚗 Voici les principales perturbations de circulation :
+
+🛣️ A1
+• Véhicule immobilisé – Autoroute de Tréves, vers Gasperich
+• Obstacle sur la chaussée – Autoroute de Tréves, vers Gasperich (1 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
+
+🛣️ A13
+• Obstacle sur la chaussée – Tunnel Markusberg en direction de Allemagne (Sarre) (1 voie(s) restreinte(s))
+• Travaux – Collectrice du Sud, vers Petange (1 voie(s) restreinte(s))
+• Travaux – Collectrice du Sud, vers Schengen (1 voie(s) restreinte(s))
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Allemagne (Sarre)
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+
+🛣️ A3
+• Obstacle sur la chaussée – Autoroute de Thionville, vers Luxembourg (1 voie(s) restreinte(s))
+• Accident – Autoroute de Thionville, vers Metz (2 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Thionville, vers Luxembourg (2 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Thionville, vers Metz (2 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Thionville, vers Luxembourg
+• Travaux – Gasperich: Bettembourg vers Grunewald
+
+🛣️ A7
+• Véhicule immobilisé – Tunnel Grouft en direction de Grunewald (1 voie(s) restreinte(s))
+… et 6 autres perturbations en cours.
+
+⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
+🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-ff2d457d7fd18d6fbc04f434-n-7036dec653c0c7cae0883d62</guid>
-<pubDate>Thu, 17 Dec 2026 14:15:03 +0000</pubDate>
-</item>
-<item>
-<title>⚠️ LUXEMBOURG – A1 | Véhicule immobilisé</title>
-<description>⚠️ LUXEMBOURG – A1 | Véhicule immobilisé
-📍 Autoroute de Tréves, vers Gasperich
-🛣️ Voie concernée : bande d’arrêt d’urgence.
-
-⚠️ Restez prudents et adaptez votre itinéraire.
-#ITLF #InfoTrafic #Luxembourg #CITA</description>
-<link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-e44ee13a0ca12a652634d394-n-56c364d5adebcf212f1cb808</guid>
-<pubDate>Thu, 17 Dec 2026 14:15:03 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-2b0c690adae99da491008c73</guid>
+<pubDate>Thu, 17 Dec 2026 19:02:31 +0000</pubDate>
 </item>
 </channel></rss>
