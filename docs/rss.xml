@@ -4,10 +4,23 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Fri, 18 Dec 2026 01:47:14 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 07:17:51 +0000</lastBuildDate>
 <item>
-<title>🚦 POINT TRAFIC LUXEMBOURG – 18/12 à 02h47</title>
-<description>🚦 POINT TRAFIC LUXEMBOURG – 18/12 à 02h47
+<title>🚧 LUXEMBOURG – A1 | Travaux de maintenance</title>
+<description>🚧 LUXEMBOURG – A1 | Travaux de maintenance
+📍 Autoroute de Tréves, vers Trier
+⚠️ 2 voie(s) restreinte(s).
+🛣️ Voie concernée : voie de gauche, voie de droite.
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-569beab2de09ee08fc285711-n-10fdc475b54987aa007b547c</guid>
+<pubDate>Fri, 18 Dec 2026 07:17:51 +0000</pubDate>
+</item>
+<item>
+<title>🚦 POINT TRAFIC LUXEMBOURG – 18/12 à 08h17</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 18/12 à 08h17
 
 🚗 Voici les principales perturbations de circulation :
 
@@ -20,9 +33,12 @@
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
 
-🛣️ A6
-• Obstacle sur la chaussée – Cessange: Belgique vers Hollerich
-• Travaux de maintenance – Autoroute d'Arlon, vers Gasperich (1 voie(s) restreinte(s))
+🛣️ A1
+• Travaux de maintenance – Autoroute de Tréves, vers Trier (2 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
 
 🛣️ A3
 • Travaux de maintenance – Autoroute de Thionville, vers Luxembourg (2 voie(s) restreinte(s))
@@ -30,11 +46,8 @@
 • Travaux de maintenance – Autoroute de Thionville, vers Luxembourg
 • Travaux – Gasperich: Bettembourg vers Grunewald
 
-🛣️ A1
-• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
-• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
-• Travaux de maintenance – Autoroute de Tréves, vers Trier
-• Travaux de maintenance – Autoroute de Tréves, vers Trier
+🛣️ A6
+• Travaux de maintenance – Autoroute d'Arlon, vers Gasperich (1 voie(s) restreinte(s))
 
 🛣️ A7
 • Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
@@ -48,7 +61,7 @@
 🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-summary-b50e52f553a52fe73104abaf</guid>
-<pubDate>Fri, 18 Dec 2026 01:47:14 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-aab8f02d38739b5c6bd0ae50</guid>
+<pubDate>Fri, 18 Dec 2026 07:17:51 +0000</pubDate>
 </item>
 </channel></rss>
