@@ -4,10 +4,23 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Sun, 20 Dec 2026 13:36:24 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 17:54:59 +0000</lastBuildDate>
 <item>
-<title>🚦 POINT TRAFIC LUXEMBOURG – 20/12 à 14h36</title>
-<description>🚦 POINT TRAFIC LUXEMBOURG – 20/12 à 14h36
+<title>🚧 LUXEMBOURG – B40 | Travaux de maintenance</title>
+<description>🚧 LUXEMBOURG – B40 | Travaux de maintenance
+📍 R-H
+⚠️ 1 voie(s) restreinte(s).
+🛣️ Voie concernée : voie de droite.
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-8103598f5aa1b613dae2e088-n-9b65f7ab81b34427cc529521</guid>
+<pubDate>Sun, 20 Dec 2026 17:54:59 +0000</pubDate>
+</item>
+<item>
+<title>🚦 POINT TRAFIC LUXEMBOURG – 20/12 à 18h54</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 20/12 à 18h54
 
 🚗 Voici les principales perturbations de circulation :
 
@@ -29,6 +42,11 @@
 🛣️ A6
 • Travaux de maintenance – Autoroute d'Arlon, vers Gasperich (1 voie(s) restreinte(s))
 
+🛣️ B40
+• Travaux de maintenance – R-H (1 voie(s) restreinte(s))
+• Défaillance d’équipement routier – H-TMI-R
+• Défaillance d’équipement routier – R-TMI-H
+
 🛣️ A1
 • Travaux de maintenance – Autoroute de Tréves, vers Gasperich
 • Travaux de maintenance – Autoroute de Tréves, vers Gasperich
@@ -37,17 +55,13 @@
 
 🛣️ A7
 • Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
-• Défaillance d’équipement routier – Tunnel Grouft en direction de Grunewald
-
-🛣️ B40
-• Défaillance d’équipement routier – H-TMI-R
-• Défaillance d’équipement routier – R-TMI-H
+… et 1 autres perturbations en cours.
 
 ⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
 🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-summary-4ee31af3d48da4f933a9fe06</guid>
-<pubDate>Sun, 20 Dec 2026 13:36:24 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-a86fb3928fa07cca18c63e8a</guid>
+<pubDate>Sun, 20 Dec 2026 17:54:59 +0000</pubDate>
 </item>
 </channel></rss>
