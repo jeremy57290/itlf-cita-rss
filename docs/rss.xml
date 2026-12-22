@@ -4,11 +4,11 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Tue, 22 Dec 2026 02:51:56 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 09:37:28 +0000</lastBuildDate>
 <item>
 <title>⚠️ LUXEMBOURG – A13 | Véhicule immobilisé</title>
 <description>⚠️ LUXEMBOURG – A13 | Véhicule immobilisé
-📍 Collectrice du Sud, vers Petange
+📍 Collectrice du Sud, vers Schengen
 ⚠️ 1 voie(s) restreinte(s).
 🛣️ Voie concernée : bande d’arrêt d’urgence, voie de gauche.
 📏 Secteur concerné : environ 100 m.
@@ -16,7 +16,77 @@
 ⚠️ Restez prudents et adaptez votre itinéraire.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-7ea713a6b2cbaccc0ddd4a82-n-3cc612c2e7862ecc11074df0</guid>
-<pubDate>Tue, 22 Dec 2026 02:51:56 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-b9813f4a6b8d11a21ab20415-n-77dc9a9fd3d1208efe42fda2</guid>
+<pubDate>Tue, 22 Dec 2026 09:37:28 +0000</pubDate>
+</item>
+<item>
+<title>🚧 LUXEMBOURG – A13 | Travaux de maintenance</title>
+<description>🚧 LUXEMBOURG – A13 | Travaux de maintenance
+📍 Differdange: sortie depuis Pétange
+⚠️ 1 voie(s) restreinte(s).
+🛣️ Voie concernée : bande d’arrêt d’urgence, voie de droite.
+📏 Secteur concerné : environ 399 m.
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-016ab7d92f14843a2437b5df-n-5504fa7ae97954336579cad5</guid>
+<pubDate>Tue, 22 Dec 2026 09:37:28 +0000</pubDate>
+</item>
+<item>
+<title>🚧 LUXEMBOURG – A13 | Travaux de maintenance</title>
+<description>🚧 LUXEMBOURG – A13 | Travaux de maintenance
+📍 Frisange: sortie depuis Allemagne (Sarre)
+📏 Secteur concerné : environ 673 m.
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-f41fa425463fd7938470c737-n-e852310f5083dc7997ea3993</guid>
+<pubDate>Tue, 22 Dec 2026 09:37:28 +0000</pubDate>
+</item>
+<item>
+<title>🚦 POINT TRAFIC LUXEMBOURG – 22/12 à 10h37</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 22/12 à 10h37
+
+🚗 Voici les principales perturbations de circulation :
+
+🛣️ A13
+• Véhicule immobilisé – Collectrice du Sud, vers Schengen (1 voie(s) restreinte(s))
+• Obstacle sur la chaussée – Tunnel Markusberg en direction de Allemagne (Sarre) (1 voie(s) restreinte(s))
+• Travaux – Collectrice du Sud, vers Petange (1 voie(s) restreinte(s))
+• Travaux – Collectrice du Sud, vers Schengen (1 voie(s) restreinte(s))
+• Travaux de maintenance – Differdange: sortie depuis Pétange (1 voie(s) restreinte(s))
+• Travaux de maintenance – Frisange: sortie depuis Allemagne (Sarre)
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Allemagne (Sarre)
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+
+🛣️ A3
+• Travaux de maintenance – Autoroute de Thionville, vers Luxembourg (2 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Thionville, vers Metz (2 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Thionville, vers Luxembourg
+• Travaux – Gasperich: Bettembourg vers Grunewald
+
+🛣️ A6
+• Travaux de maintenance – Autoroute d'Arlon, vers Gasperich (1 voie(s) restreinte(s))
+
+🛣️ A1
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
+
+🛣️ A7
+• Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
+… et 3 autres perturbations en cours.
+
+⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
+🚗 Adaptez votre itinéraire et restez prudents.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-summary-16a1d9bddeaec2ad778a49f8</guid>
+<pubDate>Tue, 22 Dec 2026 09:37:28 +0000</pubDate>
 </item>
 </channel></rss>
