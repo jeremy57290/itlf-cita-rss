@@ -4,28 +4,36 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Tue, 22 Dec 2026 21:56:58 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:56:21 +0000</lastBuildDate>
 <item>
-<title>⚠️ LUXEMBOURG – A13 | Véhicule immobilisé</title>
-<description>⚠️ LUXEMBOURG – A13 | Véhicule immobilisé
-📍 Collectrice du Sud, vers Schengen
-⚠️ 1 voie(s) restreinte(s).
-🛣️ Voie concernée : bande d’arrêt d’urgence, voie de gauche.
-
-⚠️ Restez prudents et adaptez votre itinéraire.
+<title>✅ FIN DE SIGNALEMENT – A6</title>
+<description>✅ FIN DE SIGNALEMENT – A6
+La perturbation précédemment signalée ne figure plus parmi les informations de circulation disponibles.
+📍 Autoroute d'Arlon, vers Arlon
+⚠️ La reprise normale de la circulation reste à confirmer sur place.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-d48947242bef32c2589953a1-n-8448cff6e2aa8b3acee344df</guid>
-<pubDate>Tue, 22 Dec 2026 21:56:58 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-936d99707485e456359a996c-end-0a21881a74fff3ae41cf506b</guid>
+<pubDate>Wed, 23 Dec 2026 01:56:21 +0000</pubDate>
 </item>
 <item>
-<title>🚦 POINT TRAFIC LUXEMBOURG – 22/12 à 22h56</title>
-<description>🚦 POINT TRAFIC LUXEMBOURG – 22/12 à 22h56
+<title>✅ FIN DE SIGNALEMENT – B40</title>
+<description>✅ FIN DE SIGNALEMENT – B40
+La perturbation précédemment signalée ne figure plus parmi les informations de circulation disponibles.
+📍 R-H
+⚠️ La reprise normale de la circulation reste à confirmer sur place.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-8103598f5aa1b613dae2e088-end-0a21881a74fff3ae41cf506b</guid>
+<pubDate>Wed, 23 Dec 2026 01:56:21 +0000</pubDate>
+</item>
+<item>
+<title>🚦 POINT TRAFIC LUXEMBOURG – 23/12 à 02h56</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 23/12 à 02h56
 
 🚗 Voici les principales perturbations de circulation :
 
 🛣️ A13
-• Véhicule immobilisé – Collectrice du Sud, vers Schengen (1 voie(s) restreinte(s))
 • Obstacle sur la chaussée – Tunnel Markusberg en direction de Allemagne (Sarre) (1 voie(s) restreinte(s))
 • Travaux – Collectrice du Sud, vers Petange (1 voie(s) restreinte(s))
 • Travaux – Collectrice du Sud, vers Schengen (1 voie(s) restreinte(s))
@@ -55,13 +63,13 @@
 
 🛣️ B40
 • Défaillance d’équipement routier – H-TMI-R
-… et 1 autres perturbations en cours.
+• Défaillance d’équipement routier – R-TMI-H
 
 ⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
 🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-summary-97fdb425c356e845e8e8bb22</guid>
-<pubDate>Tue, 22 Dec 2026 21:56:58 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-57d3d6ee3de0ccfb257a7ae8</guid>
+<pubDate>Wed, 23 Dec 2026 01:56:21 +0000</pubDate>
 </item>
 </channel></rss>
