@@ -4,7 +4,19 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Thu, 24 Dec 2026 01:03:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 07:18:14 +0000</lastBuildDate>
+<item>
+<title>⚠️ LUXEMBOURG – A4 | Véhicule immobilisé</title>
+<description>⚠️ LUXEMBOURG – A4 | Véhicule immobilisé
+📍 Lankelz: Esch vers Pétange
+📏 Secteur concerné : environ 100 m.
+
+⚠️ Restez prudents et adaptez votre itinéraire.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-c9e9c6d9c7d61dcaf11d5bc7-n-6d8e488c5831a9e7a26ae45d</guid>
+<pubDate>Thu, 24 Dec 2026 07:18:14 +0000</pubDate>
+</item>
 <item>
 <title>⚠️ LUXEMBOURG – A13 | Véhicule immobilisé</title>
 <description>⚠️ LUXEMBOURG – A13 | Véhicule immobilisé
@@ -15,16 +27,17 @@
 ⚠️ Restez prudents et adaptez votre itinéraire.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-5f393bb289d12ad66e7490e9-n-27bc7bf6b33bfa2b81763825</guid>
-<pubDate>Thu, 24 Dec 2026 01:03:03 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-53b9f25fa7805e116457c9fc-n-27bc7bf6b33bfa2b81763825</guid>
+<pubDate>Thu, 24 Dec 2026 07:18:14 +0000</pubDate>
 </item>
 <item>
-<title>🚦 POINT TRAFIC LUXEMBOURG – 24/12 à 02h03</title>
-<description>🚦 POINT TRAFIC LUXEMBOURG – 24/12 à 02h03
+<title>🚦 POINT TRAFIC LUXEMBOURG – 24/12 à 08h18</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 24/12 à 08h18
 
 🚗 Voici les principales perturbations de circulation :
 
 🛣️ A13
+• Véhicule immobilisé – Collectrice du Sud, vers Petange
 • Véhicule immobilisé – Collectrice du Sud, vers Petange
 • Obstacle sur la chaussée – Tunnel Markusberg en direction de Allemagne (Sarre) (1 voie(s) restreinte(s))
 • Travaux – Collectrice du Sud, vers Petange (1 voie(s) restreinte(s))
@@ -33,6 +46,9 @@
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
 • Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+
+🛣️ A4
+• Véhicule immobilisé – Lankelz: Esch vers Pétange
 
 🛣️ A3
 • Travaux de maintenance – Autoroute de Thionville, vers Luxembourg (2 voie(s) restreinte(s))
@@ -51,17 +67,13 @@
 
 🛣️ A7
 • Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
-• Défaillance d’équipement routier – Tunnel Grouft en direction de Grunewald
-
-🛣️ B40
-• Défaillance d’équipement routier – H-TMI-R
-… et 1 autres perturbations en cours.
+… et 3 autres perturbations en cours.
 
 ⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
 🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-summary-f09f98757ea6b77b704c7b16</guid>
-<pubDate>Thu, 24 Dec 2026 01:03:03 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-7ba8aed18aa04ccd3d735fa5</guid>
+<pubDate>Thu, 24 Dec 2026 07:18:14 +0000</pubDate>
 </item>
 </channel></rss>
