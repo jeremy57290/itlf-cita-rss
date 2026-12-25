@@ -4,10 +4,21 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Fri, 25 Dec 2026 19:56:36 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:39:57 +0000</lastBuildDate>
 <item>
-<title>🚦 POINT TRAFIC LUXEMBOURG – 25/12 à 20h56</title>
-<description>🚦 POINT TRAFIC LUXEMBOURG – 25/12 à 20h56
+<title>✅ FIN DE SIGNALEMENT – A6</title>
+<description>✅ FIN DE SIGNALEMENT – A6
+La perturbation précédemment signalée ne figure plus parmi les informations de circulation disponibles.
+📍 Autoroute d'Arlon, vers Gasperich
+⚠️ La reprise normale de la circulation reste à confirmer sur place.
+#ITLF #InfoTrafic #Luxembourg #CITA</description>
+<link>https://www.cita.lu/</link>
+<guid isPermaLink="false">itlf-cita-6dd8bf1d212c0d1a6662b858-end-32ea39da129b0281ee5f5780</guid>
+<pubDate>Fri, 25 Dec 2026 23:39:57 +0000</pubDate>
+</item>
+<item>
+<title>🚦 POINT TRAFIC LUXEMBOURG – 26/12 à 00h39</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 26/12 à 00h39
 
 🚗 Voici les principales perturbations de circulation :
 
@@ -47,7 +58,7 @@
 🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-summary-e36d1193939b74f10d33cccf</guid>
-<pubDate>Fri, 25 Dec 2026 19:56:36 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-f22c258ce008fbd9ad851e37</guid>
+<pubDate>Fri, 25 Dec 2026 23:39:57 +0000</pubDate>
 </item>
 </channel></rss>
