@@ -4,38 +4,50 @@
 <link>https://www.cita.lu/</link>
 <description>Alertes et points trafic sur les routes du Luxembourg.</description>
 <language>fr-LU</language>
-<lastBuildDate>Mon, 28 Dec 2026 00:28:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 07:12:29 +0000</lastBuildDate>
 <item>
-<title>✅ FIN DE SIGNALEMENT – A4</title>
-<description>✅ FIN DE SIGNALEMENT – A4
-La perturbation précédemment signalée ne figure plus parmi les informations de circulation disponibles.
-📍 Foetz: sortie depuis Esch
-⚠️ La reprise normale de la circulation reste à confirmer sur place.
+<title>🚦 POINT TRAFIC LUXEMBOURG – 28/12 à 08h12</title>
+<description>🚦 POINT TRAFIC LUXEMBOURG – 28/12 à 08h12
+
+🚗 Voici les principales perturbations de circulation :
+
+🛣️ A13
+• Obstacle sur la chaussée – Tunnel Markusberg en direction de Allemagne (Sarre) (1 voie(s) restreinte(s))
+• Travaux – Collectrice du Sud, vers Petange (1 voie(s) restreinte(s))
+• Travaux – Collectrice du Sud, vers Schengen (1 voie(s) restreinte(s))
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Allemagne (Sarre)
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+• Défaillance d’équipement routier – Tunnel Markusberg en direction de Pétange
+
+🛣️ A3
+• Travaux de maintenance – Autoroute de Thionville, vers Luxembourg (2 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Thionville, vers Metz (2 voie(s) restreinte(s))
+• Travaux de maintenance – Autoroute de Thionville, vers Luxembourg
+• Travaux – Gasperich: Bettembourg vers Grunewald
+
+🛣️ A6
+• Travaux de maintenance – Autoroute d'Arlon, vers Gasperich (1 voie(s) restreinte(s))
+
+🛣️ A1
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Gasperich
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
+• Travaux de maintenance – Autoroute de Tréves, vers Trier
+
+🛣️ A7
+• Défaillance d’équipement routier – Tunnel Grouft en direction de Friedhof
+• Défaillance d’équipement routier – Tunnel Grouft en direction de Grunewald
+
+🛣️ B40
+• Défaillance d’équipement routier – H-TMI-R
+• Défaillance d’équipement routier – R-TMI-H
+
+⚠️ Certaines perturbations peuvent durer plusieurs jours. La circulation peut évoluer.
+🚗 Adaptez votre itinéraire et restez prudents.
 #ITLF #InfoTrafic #Luxembourg #CITA</description>
 <link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-da0c7d8ad64c531b098ce5ed-end-50833c93d3c33a384175898c</guid>
-<pubDate>Mon, 28 Dec 2026 00:28:00 +0000</pubDate>
-</item>
-<item>
-<title>✅ FIN DE SIGNALEMENT – A3</title>
-<description>✅ FIN DE SIGNALEMENT – A3
-La perturbation précédemment signalée ne figure plus parmi les informations de circulation disponibles.
-📍 Autoroute de Thionville, vers Metz
-⚠️ La reprise normale de la circulation reste à confirmer sur place.
-#ITLF #InfoTrafic #Luxembourg #CITA</description>
-<link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-2ea3f896447686ba66711d10-end-50833c93d3c33a384175898c</guid>
-<pubDate>Mon, 28 Dec 2026 00:28:00 +0000</pubDate>
-</item>
-<item>
-<title>✅ FIN DE SIGNALEMENT – A1</title>
-<description>✅ FIN DE SIGNALEMENT – A1
-La perturbation précédemment signalée ne figure plus parmi les informations de circulation disponibles.
-📍 Autoroute de Tréves, vers Gasperich
-⚠️ La reprise normale de la circulation reste à confirmer sur place.
-#ITLF #InfoTrafic #Luxembourg #CITA</description>
-<link>https://www.cita.lu/</link>
-<guid isPermaLink="false">itlf-cita-30d847438bd37155fb8977fb-end-50833c93d3c33a384175898c</guid>
-<pubDate>Mon, 28 Dec 2026 00:28:00 +0000</pubDate>
+<guid isPermaLink="false">itlf-cita-summary-9b38d29c11f7dadc6927e561</guid>
+<pubDate>Mon, 28 Dec 2026 07:12:29 +0000</pubDate>
 </item>
 </channel></rss>
